@@ -1,0 +1,2 @@
+ - Parts of SQL Server service creation scripts and docker file copied from https://github.com/thirdgen88/mssql-docker were created by Kevin Collins and Rytis Ilciukas. Go ahead and give them a star, they truly deserve that.
+ - Idea of reading docker secrets in ASP.NET was inspired by this article: https://nvd.codes/post/use-docker-secrets-in-asp-net-core.
