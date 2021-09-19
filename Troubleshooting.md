@@ -1,0 +1,2 @@
+# Docker containers
+- If mssql container fails to start with errors like 'no such file' or similar, make sure that EOL in .sh scripts is set to ```LF```, not ```CRLF```. You can check and change that setting by opening files ```docker-entrypoint.sh``` and ```healthcheck.sh``` in Visual Studio Code, pressing ```Ctrl + Shift + P```, typing ```Change end of line sequence```, confirming, and using ```LF``` option. The issue is due to fact that container is linux-based, and CRLF is standard for Windows. For some reason git resets this setting on commit sometimes.
