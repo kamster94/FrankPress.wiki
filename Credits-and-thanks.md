@@ -1,2 +1,4 @@
  - Parts of SQL Server service creation scripts and docker file copied from https://github.com/thirdgen88/mssql-docker were created by Kevin Collins and Rytis Ilciukas. Go ahead and give them a star, they truly deserve that.
  - Idea of reading docker secrets in ASP.NET was inspired by this article: https://nvd.codes/post/use-docker-secrets-in-asp-net-core.
+ - TypeScript implementation of Auth0 wire up comes from https://github.com/alexeyzimarev/auth0-vue3-ts and was created by Alexey Zimarev.
+ - ASP.NET setup for Auth0 inspired by Auth0 documentation.
